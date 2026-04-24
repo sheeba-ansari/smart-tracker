@@ -1,0 +1,1062 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #667eea, #764ba2);
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    width: 320px;
+    margin: 20px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+input {
+    padding: 10px;
+    width: 65%;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 5px 8px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: transparent;
+    color: inherit;
+    transition: 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* ONLY Add button */
+.add-btn {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background: #ff7eb3;
+    color: white;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #ff4e9b;
+}
+
+li {
+    list-style: none;
+    margin-top: 10px;
+    padding: 12px;
+    background: #845c5c;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+    font-size: 16px;
+}
+li:hover {
+    transform: scale(1.02);
+    background: #c7d9e1;
+}
+.dark {
+    background: #121212;
+    color: rgb(205, 122, 122);
+}
+
+.dark .box {
+    background: rgba(255,255,255,0.1);
+}
+
+.dark input {
+    background: #333;
+    color: rgb(196, 129, 129);
+}
+
+.dark button {
+    background: #444;
+}
+.progress-box {
+    width: 100%;
+    height: 10px;
+    background: #afa1a1;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+#progressBar {
+    height: 10px;
+    width: 0%;
+    background: limegreen;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.input-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.input-container input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+.input-container button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #f7729e;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-container button:hover {
+    background: #a25d75;
+}
+.input-container input,
+.input-container button {
+    height: 40px;
+}
+
+.input-container button {
+    min-width: 80px;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.input-container {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+
+.input-container input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    width: 180px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.input-container input:focus {
+    transform: scale(1.05);
+}
+
+.input-container button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ff7a18;
+    background: linear-gradient(45deg, #ff7a18, #ffb347);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.input-container button:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+}
+
+/* TASK LIST */
+#taskList {
+    max-width: 400px;
+    margin: auto;
+    padding: 0;
+}
+
+#taskList li {
+    list-style: none;
+    background: white;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: scale(1.02);
+}
+
+#taskList button {
+    margin-left: 5px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 16px;
+}
+.input-container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+#taskList li {
+    animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== TITLE GLOW ===== */
+h1 {
+    font-size: 32px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.3);
+    margin-bottom: 20px;
+}
+
+/* ===== BOX SOFT CARD LOOK ===== */
+.box {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    backdrop-filter: blur(8px);
+}
+
+/* ===== TASK ITEM ANIMATION ===== */
+#taskList li {
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: scale(1.02);
+    background: rgba(255,255,255,0.15);
+}
+
+/* ===== COMPLETED STYLE ===== */
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* ===== PROGRESS BAR UPGRADE ===== */
+.progress-box {
+    width: 100%;
+    height: 10px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    transition: width 0.4s ease;
+}
+
+/* ===== INPUT FOCUS EFFECT ===== */
+input:focus {
+    outline: none;
+    box-shadow: 0 0 8px #ff7eb3;
+}
+
+/* ===== DARK MODE SMOOTH ===== */
+.dark {
+    transition: 0.3s;
+}
+
+/* ===== MAIN BACKGROUND ===== */
+body {
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    color: #2c3e50;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: #6c5ce7;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* ===== BOX CARD ===== */
+.box {
+    background: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* ===== INPUT ===== */
+input {
+    background: #f1f2f6;
+    border: 1px solid #dcdde1;
+}
+
+/* focus */
+input:focus {
+    border: 1px solid #6c5ce7;
+    box-shadow: 0 0 6px rgba(108,92,231,0.3);
+}
+
+/* ===== ADD BUTTON ===== */
+.add-btn {
+    background: linear-gradient(45deg, #ff7675, #fd79a8);
+    color: white;
+}
+
+.add-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== TASK ITEMS ===== */
+#taskList li {
+    background: #f8f9fa;
+    color: #2d3436;
+    border-left: 5px solid #6c5ce7;
+}
+
+/* completed task */
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* ===== PROGRESS BAR ===== */
+#progressBar {
+    background: linear-gradient(90deg, #00b894, #55efc4);
+}
+
+/* ===== ALL BOXES ===== */
+.box {
+    border: 2px solid #000;
+}
+
+/* ===== INPUTS ===== */
+input {
+    border: 2px solid #000;
+}
+
+/* focus effect */
+input:focus {
+    border: 2px solid #000;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    border: 2px solid #000;
+}
+
+/* ===== TASK ITEMS ===== */
+#taskList li {
+    border: 2px solid #000;
+}
+
+/* ===== PROGRESS BAR OUTER BOX ===== */
+.progress-box {
+    border: 2px solid #000;
+}
+
+/* ===== PROGRESS BAR INNER ===== */
+#progressBar {
+    border-right: 2px solid #000;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+    background: linear-gradient(135deg, #ffecd2, #fcb69f, #a1c4fd);
+    background-size: 300% 300%;
+    animation: bgMove 10s ease infinite;
+    color: #2c3e50;
+}
+
+/* background animation */
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== TITLE ===== */
+h1 {
+    color: #6c5ce7;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ===== BOX ===== */
+.box {
+    background: rgba(255,255,255,0.7);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+/* ===== INPUT ===== */
+input {
+    background: #ffffff;
+    border: 2px solid #a29bfe;
+}
+
+input:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 10px rgba(108,92,231,0.3);
+}
+
+/* ===== ADD BUTTON ===== */
+.add-btn {
+    background: linear-gradient(45deg, #ff7675, #fd79a8, #74b9ff);
+    color: white;
+    border: none;
+}
+
+.add-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== TASK ITEMS ===== */
+#taskList li {
+    background: #ffffff;
+    border-left: 6px solid #6c5ce7;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+}
+
+/* completed */
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-box {
+    background: #eee;
+}
+
+#progressBar {
+    background: linear-gradient(90deg, #00b894, #fdcb6e, #e17055);
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+    color: #2c3e50;
+
+    margin-bottom: 25px;
+
+    letter-spacing: 1px;
+
+    position: relative;
+}
+
+/* simple underline effect */
+h1::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    background: linear-gradient(90deg, #6c5ce7, #00b894);
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+/* container */
+.bg-objects {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+/* circles */
+.bg-objects span {
+    position: absolute;
+    display: block;
+    width: 60px;
+    height: 60px;
+    background: rgba(108,92,231,0.2);
+    border-radius: 50%;
+    animation: floatUp 20s linear infinite;
+}
+
+/* different positions */
+.bg-objects span:nth-child(1) {
+    left: 10%;
+    animation-duration: 18s;
+    width: 80px;
+    height: 80px;
+}
+
+.bg-objects span:nth-child(2) {
+    left: 30%;
+    animation-duration: 22s;
+}
+
+.bg-objects span:nth-child(3) {
+    left: 60%;
+    animation-duration: 25s;
+    background: rgba(0,184,148,0.2);
+}
+
+.bg-objects span:nth-child(4) {
+    left: 80%;
+    animation-duration: 20s;
+    background: rgba(253,121,168,0.2);
+}
+
+/* animation */
+@keyframes floatUp {
+    0% {
+        bottom: -100px;
+        transform: translateX(0) scale(1);
+    }
+    100% {
+        bottom: 100%;
+        transform: translateX(50px) scale(1.5);
+    }
+}
+
+/* ===== BOX ===== */
+.box {
+    border: 2px solid #dcd6f7; /* soft lavender */
+}
+
+/* ===== TASK ITEMS ===== */
+#taskList li {
+    border: 2px solid #c7f9cc; /* soft green */
+}
+
+/* ===== INPUT FIELDS ===== */
+input {
+    border: 2px solid #ffd6e0; /* soft pink */
+}
+
+/* ===== BUTTONS ===== */
+button {
+    border: 2px solid #bae6fd; /* soft sky blue */
+}
+
+/* ===== PROGRESS BOX ===== */
+.progress-box {
+    border: 2px solid #ffe5b4; /* soft peach */
+}
+
+/* ===== DATE INPUT ===== */
+#taskDate {
+    border: 2px solid #fcd5ce; /* soft coral */
+}
+
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee, #dfe9f3);
+    color: #2c3e50;
+    animation: fadeIn 0.8s ease-in;
+}
+
+/* fade in */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #6c5ce7;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* ===== BOX ===== */
+.box {
+    background: rgba(255,255,255,0.7);
+    border: 2px solid #dcd6f7;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== INPUTS ===== */
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #ffd6e0;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6c5ce7;
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #bae6fd;
+    background: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: #f1f5f9;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ===== TASK LIST ===== */
+#taskList li {
+    list-style: none;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: #ffffff;
+    border-left: 5px solid #6c5ce7;
+    display: flex;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-2px);
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    border-left: 5px solid #00b894;
+}
+
+/* ===== PROGRESS ===== */
+.progress-box {
+    height: 10px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #ffe5b4;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00b894, #74b9ff);
+    transition: 0.4s;
+}
+
+/* ===== GLOBAL ===== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #2c3e50;
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    color: #6c5ce7;
+    margin-bottom: 25px;
+    letter-spacing: 2px;
+}
+
+/* ===== BOX ===== */
+.box {
+    background: rgba(255,255,255,0.8);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.05);
+    backdrop-filter: blur(6px);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-3px);
+}
+
+/* ===== INPUTS ===== */
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #dcdde1;
+    outline: none;
+    background: #fff;
+}
+
+input:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 8px rgba(108,92,231,0.3);
+}
+
+/* ===== BUTTONS ===== */
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(45deg, #74b9ff, #a29bfe);
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* ===== TASK LIST ===== */
+#taskList li {
+    list-style: none;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #6c5ce7;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-2px);
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    border-left: 5px solid #00b894;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-box {
+    height: 10px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00b894, #74b9ff);
+    transition: width 0.4s ease;
+}
+
+/* ===== BACKGROUND ===== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: #2c3e50;
+
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+    background-size: 400% 400%;
+    animation: bgMove 10s ease infinite;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    color: white;
+    text-shadow: 0 0 10px rgba(0,0,0,0.3);
+    margin-bottom: 25px;
+}
+
+/* ===== BOX ===== */
+.box {
+    background: rgba(255,255,255,0.75);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+/* ===== INPUT ===== */
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    background: #f1f2f6;
+}
+
+input:focus {
+    box-shadow: 0 0 8px #6c5ce7;
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* ===== TASK LIST ===== */
+#taskList li {
+    list-style: none;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    border-left: 6px solid #ff6b6b;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-3px);
+}
+
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    border-left: 6px solid #00b894;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-box {
+    height: 10px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00b894, #74b9ff, #a29bfe);
+    transition: width 0.4s ease;
+}
+/* ===== BACKGROUND UPGRADE ===== */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+
+    background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #84fab0);
+    background-size: 400% 400%;
+    animation: bgFlow 12s ease infinite;
+}
+
+@keyframes bgFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== GLASS BOX ===== */
+.box {
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 500px;
+
+    border: 1px solid rgba(255,255,255,0.4);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-4px);
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    font-weight: 800;
+    color: white;
+    text-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+/* ===== INPUT ===== */
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #f1f2f6;
+    transition: 0.3s;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #6c5ce7;
+}
+
+/* ===== BUTTON ===== */
+button {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: none;
+
+    background: linear-gradient(45deg, #ff6b6b, #feca57, #48dbfb);
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+/* ===== TASK ITEMS ===== */
+#taskList li {
+    list-style: none;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 12px;
+
+    background: rgba(255,255,255,0.9);
+    display: flex;
+    justify-content: space-between;
+
+    border-left: 6px solid #ff6b6b;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+#taskList li:hover {
+    transform: translateY(-3px);
+}
+
+/* completed state */
+#taskList li.completed {
+    text-decoration: line-through;
+    opacity: 0.5;
+    border-left: 6px solid #00b894;
+}
+
+/* ===== PROGRESS BAR ===== */
+.progress-box {
+    height: 10px;
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #00b894, #74b9ff, #a29bfe);
+    transition: width 0.4s ease;
+}
+
+
+/* ONLY BORDER COLOR CHANGE (SAFE) */
+
+.box {
+    border-color: #5a3e2b;
+}
+
+input {
+    border-color: #5a3e2b;
+}
+
+button {
+    border-color: #5a3e2b;
+}
+
+#taskList li {
+    border-color: #5a3e2b;
+}
+
+.progress-box {
+    border-color: #5a3e2b;
+}
